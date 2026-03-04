@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Apex Gaming Laptop",
+    "category": "laptop",
+    "price": 1499,
+    "tags": ["gaming", "high-performance", "RTX", "fast"],
+    "description": "Powerful gaming laptop with RTX 4070, 16GB RAM, 144Hz display.",
+    "image": "🎮"
+  },
+  {
+    "id": 2,
+    "name": "StudyMate Budget Laptop",
+    "category": "laptop",
+    "price": 399,
+    "tags": ["budget", "student", "affordable", "lightweight"],
+    "description": "Lightweight and affordable laptop perfect for students and everyday tasks.",
+    "image": "📚"
+  },
+  {
+    "id": 3,
+    "name": "ProBook Ultrabook",
+    "category": "laptop",
+    "price": 899,
+    "tags": ["business", "thin", "professional", "portable"],
+    "description": "Ultra-thin business laptop with all-day battery life.",
+    "image": "💼"
+  },
+  {
+    "id": 4,
+    "name": "NoiseFree Pro Headphones",
+    "category": "audio",
+    "price": 299,
+    "tags": ["headphones", "noise-cancelling", "wireless", "music"],
+    "description": "Premium noise-cancelling wireless headphones with 30hr battery.",
+    "image": "🎧"
+  },
+  {
+    "id": 5,
+    "name": "BudgetBuds Earphones",
+    "category": "audio",
+    "price": 49,
+    "tags": ["earbuds", "budget", "affordable", "wireless"],
+    "description": "Affordable wireless earbuds with surprising sound quality.",
+    "image": "🎵"
+  },
+  {
+    "id": 6,
+    "name": "ClearView 4K Monitor",
+    "category": "monitor",
+    "price": 649,
+    "tags": ["monitor", "4K", "design", "creative", "color-accurate"],
+    "description": "27-inch 4K IPS monitor ideal for designers and content creators.",
+    "image": "🖥️"
+  },
+  {
+    "id": 7,
+    "name": "SwiftMech Keyboard",
+    "category": "accessories",
+    "price": 129,
+    "tags": ["keyboard", "mechanical", "gaming", "typing", "RGB"],
+    "description": "Compact mechanical keyboard with RGB backlighting and tactile switches.",
+    "image": "⌨️"
+  },
+  {
+    "id": 8,
+    "name": "PrecisionClick Pro Mouse",
+    "category": "accessories",
+    "price": 79,
+    "tags": ["mouse", "gaming", "ergonomic", "wireless"],
+    "description": "Ergonomic wireless gaming mouse with 25,000 DPI sensor.",
+    "image": "🖱️"
+  }
+]
