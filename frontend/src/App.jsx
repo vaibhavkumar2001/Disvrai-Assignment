@@ -3,7 +3,7 @@ import ProductCard from "./components/ProductCard";
 import SearchBar from "./components/SearchBar";
 import Header from "./components/Header";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = "https://disvrai-assignment.vercel.app/";
 
 export default function App() {
   const [allProducts, setAllProducts] = useState([]);
